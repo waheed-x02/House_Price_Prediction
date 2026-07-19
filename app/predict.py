@@ -12,7 +12,7 @@ def predict_price(house_data):
     sqft_living = house_data["sqft_living"]
     sqft_lot = house_data["sqft_lot"]
     floors = house_data["floors"]
-    water_front = house_data["water_front"]
+    waterfront = house_data["waterfront"]
     view = house_data["view"]
     condition = house_data["condition"]
     grade = house_data["grade"]
@@ -38,7 +38,7 @@ def predict_price(house_data):
         sqft_living,
         sqft_lot,
         floors,
-        water_front,
+        waterfront,
         view,
         condition,
         grade,

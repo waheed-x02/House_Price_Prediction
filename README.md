@@ -4,6 +4,17 @@ An end-to-end machine learning project that predicts house prices using the **Ki
 
 ---
 
+<h2>Screenshots</h2>
+
+<h3>Home Page</h3>
+<img src="screenshots/Capture-1.PNG" alt="Home Page" width="700">
+
+<h3>Movie Details</h3>
+<img src="screenshots/Capture-2.PNG" alt="Movie Details" width="700">
+
+<h3>Recommendations</h3>
+<img src="screenshots/Capture-3.PNG" alt="Recommendations" width="700">
+
 ## 📌 Project Overview
 
 This project was built to practice the complete machine learning development process using Python and scikit-learn.
@@ -97,7 +108,7 @@ The Random Forest model achieved significantly better performance and was select
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/House-Price-Prediction.git
+git clone https://github.com/waheed-x02/House-Price-Prediction.git
 ```
 
 Navigate to the project
