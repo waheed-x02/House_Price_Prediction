@@ -6,14 +6,11 @@ An end-to-end machine learning project that predicts house prices using the **Ki
 
 <h2>Screenshots</h2>
 
-<h3>Home Page</h3>
-<img src="screenshots/Capture-1.PNG" alt="Home Page" width="700">
+<img src="screenshots/Capture-1.PNG" width="700">
 
-<h3>Movie Details</h3>
-<img src="screenshots/Capture-2.PNG" alt="Movie Details" width="700">
+<img src="screenshots/Capture-2.PNG" width="700">
 
-<h3>Recommendations</h3>
-<img src="screenshots/Capture-3.PNG" alt="Recommendations" width="700">
+<img src="screenshots/Capture-3.PNG" width="700">
 
 ## 📌 Project Overview
 
